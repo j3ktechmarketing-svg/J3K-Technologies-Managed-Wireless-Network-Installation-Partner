@@ -1,4 +1,4 @@
-# J3K Technologies | managed wireless network installation partner | enterprise managed wireless services provider | managed wireless network contractor for corporate offices
+# J3K Technologies | Managed wireless network installation partner | Enterprise managed wireless services provider | Managed wireless network contractor for corporate offices
 
 Enterprise-grade, SLA-backed managed wireless services designed for large organizations. J3K Technologies delivers compliance-ready, certified, and locally supported managed wireless network solutions for corporate and enterprise environments.
 
